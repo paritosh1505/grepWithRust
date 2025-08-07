@@ -1,0 +1,1 @@
+/home/ricky/MyWork/AllRustProject/pattern_finder_file/target/debug/pattern_finder_file: /home/ricky/MyWork/AllRustProject/pattern_finder_file/src/grepfile.rs /home/ricky/MyWork/AllRustProject/pattern_finder_file/src/main.rs
